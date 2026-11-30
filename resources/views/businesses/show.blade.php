@@ -1,3 +1,4 @@
+
 @extends('layouts.app')
 
 @section('title', 'Detail UMKM')
@@ -20,11 +21,19 @@
         </p>
     </div>
 
-    <a href="{{ route('businesses.edit', $business->id) }}"
-       class="btn btn-warning">
-        <i class="bi bi-pencil-square me-2"></i>
-        Edit UMKM
-    </a>
+    <div class="d-flex gap-2 flex-wrap">
+        <a href="{{ route('businesses.categories.index', $business->id) }}"
+           class="btn btn-primary">
+            <i class="bi bi-tags me-2"></i>
+            Kelola Kategori
+        </a>
+
+        <a href="{{ route('businesses.edit', $business->id) }}"
+           class="btn btn-warning">
+            <i class="bi bi-pencil-square me-2"></i>
+            Edit UMKM
+        </a>
+    </div>
 </div>
 
 <div class="stat-card">
