@@ -5,6 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\BusinessController;
 use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\ProductController;
 
 // Halaman utama
 Route::get('/', function () {
@@ -32,6 +33,8 @@ Route::middleware('auth')->group(function () {
         CategoryController::class
     )->except(['show']);
 
+    Route::resource('businesses.products', ProductController::class)
+    ->except(['show']);
     // Profil
     Route::get('/profile', [ProfileController::class, 'edit'])
         ->name('profile.edit');
