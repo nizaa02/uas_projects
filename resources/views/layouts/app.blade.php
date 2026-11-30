@@ -32,7 +32,8 @@
                 <span>Dasbor</span>
             </a>
 
-            <a href="#" class="menu-link">
+            <a href="{{ route('businesses.index') }}"
+                class="menu-link {{ request()->routeIs('businesses.*') ? 'active' : '' }}">
                 <i class="bi bi-shop"></i>
                 <span>Data UMKM</span>
             </a>

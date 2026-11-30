@@ -97,20 +97,25 @@
 
 <div class="row g-4">
 
-    <div class="col-md-6 col-xl-4">
-        <div class="quick-card">
+   <div class="col-md-6 col-xl-4">
+        <a href="{{ route('businesses.index') }}"
+            class="quick-card-link">
 
-            <div class="quick-icon icon-blue">
-                <i class="bi bi-shop"></i>
+            <div class="quick-card">
+
+                <div class="quick-icon icon-blue">
+                    <i class="bi bi-shop"></i>
+                </div>
+
+                <h6>Data UMKM</h6>
+
+                <p>
+                    Tambahkan dan kelola informasi usaha yang kamu miliki.
+                </p>
+
             </div>
 
-            <h6>Data UMKM</h6>
-
-            <p>
-                Tambahkan dan kelola informasi usaha yang kamu miliki.
-            </p>
-
-        </div>
+        </a>
     </div>
 
 

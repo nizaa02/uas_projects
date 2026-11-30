@@ -43,6 +43,10 @@ Route::middleware(['auth'])->group(function () {
         CategoryController::class
     )->except(['show']);
 
+    Route::middleware('auth')->group(function () {
+        Route::resource('businesses', BusinessController::class);
+    });
+
 });
 
 /*
