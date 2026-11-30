@@ -1,9 +1,8 @@
+
 import './bootstrap';
 
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap/js/bootstrap.bundle.min.js';
+import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 
-import 'bootstrap-icons/font/bootstrap-icons.css';
 import Chart from 'chart.js/auto';
 window.Chart = Chart;
 
