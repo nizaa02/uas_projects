@@ -1,10 +1,7 @@
-
 import './bootstrap';
 
-import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+import Alpine from 'alpinejs';
 
-import Chart from 'chart.js/auto';
-window.Chart = Chart;
+window.Alpine = Alpine;
 
-import Swal from 'sweetalert2';
-window.Swal = Swal;
+Alpine.start();
